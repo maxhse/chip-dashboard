@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-17T15:00:57+08:00",
+ "built_at": "2026-12-17T15:16:18+08:00",
  "rankings": {
   "1": {
    "complete": true,
@@ -2895,10 +2895,6 @@
  "series": {
   "tpex_dealer": [
    {
-    "d": "2026-11-19",
-    "v": -2190449627.0
-   },
-   {
     "d": "2026-11-20",
     "v": -1159109313.0
    },
@@ -2973,13 +2969,13 @@
    {
     "d": "2026-12-16",
     "v": 1362090568.0
+   },
+   {
+    "d": "2026-12-17",
+    "v": 1212941128.0
    }
   ],
   "tpex_foreign": [
-   {
-    "d": "2026-11-19",
-    "v": 1184895294.0
-   },
    {
     "d": "2026-11-20",
     "v": 7678209617.0
@@ -3055,6 +3051,10 @@
    {
     "d": "2026-12-16",
     "v": 3237715482.0
+   },
+   {
+    "d": "2026-12-17",
+    "v": -5049792002.0
    }
   ],
   "tpex_margin": [
@@ -3141,10 +3141,6 @@
   ],
   "tpex_trust": [
    {
-    "d": "2026-11-19",
-    "v": -1058222832.0
-   },
-   {
     "d": "2026-11-20",
     "v": 513145901.0
    },
@@ -3219,6 +3215,10 @@
    {
     "d": "2026-12-16",
     "v": 561009515.0
+   },
+   {
+    "d": "2026-12-17",
+    "v": 3255792865.0
    }
   ],
   "twse_dealer": [
@@ -3633,56 +3633,56 @@
   ]
  },
  "status": {
-  "_checked_at": "2026-12-17T15:00:55+08:00",
+  "_checked_at": "2026-12-17T15:16:16+08:00",
   "stock_flows": {
    "data_date": "2026-12-16",
    "error": null,
    "label": "個股買賣超排行",
    "ok": true,
-   "updated_at": "2026-12-17T15:00:55+08:00"
+   "updated_at": "2026-12-17T15:16:16+08:00"
   },
   "taifex_tx": {
    "data_date": "2026-12-17",
    "error": null,
    "label": "台指期外資未平倉",
    "ok": true,
-   "updated_at": "2026-12-17T15:00:49+08:00"
+   "updated_at": "2026-12-17T15:16:07+08:00"
   },
   "tpex_insti": {
-   "data_date": "2026-12-16",
+   "data_date": "2026-12-17",
    "error": null,
    "label": "櫃買三大法人",
    "ok": true,
-   "updated_at": "2026-12-17T15:00:47+08:00"
+   "updated_at": "2026-12-17T15:15:34+08:00"
   },
   "tpex_margin": {
    "data_date": "2026-12-16",
    "error": null,
    "label": "上櫃融資餘額",
    "ok": true,
-   "updated_at": "2026-12-17T15:00:48+08:00"
+   "updated_at": "2026-12-17T15:15:35+08:00"
   },
   "twse_insti": {
    "data_date": "2026-12-17",
    "error": null,
    "label": "證交所三大法人",
    "ok": true,
-   "updated_at": "2026-12-17T15:00:47+08:00"
+   "updated_at": "2026-12-17T15:15:34+08:00"
   },
   "twse_margin": {
    "data_date": "2026-12-16",
    "error": null,
    "label": "上市融資餘額",
    "ok": true,
-   "updated_at": "2026-12-17T15:00:48+08:00"
+   "updated_at": "2026-12-17T15:15:35+08:00"
   }
  },
  "summary": {
   "dates": {
-   "tpex_dealer": "2026-12-16",
-   "tpex_foreign": "2026-12-16",
+   "tpex_dealer": "2026-12-17",
+   "tpex_foreign": "2026-12-17",
    "tpex_margin": "2026-12-16",
-   "tpex_trust": "2026-12-16",
+   "tpex_trust": "2026-12-17",
    "twse_dealer": "2026-12-17",
    "twse_foreign": "2026-12-17",
    "twse_margin": "2026-12-16",
@@ -3700,11 +3700,11 @@
   {
    "d": "2026-12-17",
    "oi": -101935,
-   "tp_d": null,
-   "tp_f": null,
+   "tp_d": 1212941128,
+   "tp_f": -5049792002,
    "tp_m": null,
    "tp_mc": null,
-   "tp_t": null,
+   "tp_t": 3255792865,
    "tw_d": 5694245811,
    "tw_f": -9622156445,
    "tw_m": null,
@@ -3980,45 +3980,45 @@
  ],
  "windows": {
   "1": {
-   "tpex_foreign": 3237715482.0,
+   "tpex_foreign": -5049792002.0,
    "tpex_margin": -681174000.0,
-   "tpex_trust": 561009515.0,
+   "tpex_trust": 3255792865.0,
    "twse_foreign": -9622156445.0,
    "twse_margin": 1600750000.0,
    "twse_trust": 16877953602.0,
    "tx_foreign_oi": -2364.0
   },
   "10": {
-   "tpex_foreign": 4872820985.0,
+   "tpex_foreign": -3747985592.0,
    "tpex_margin": -3336157000.0,
-   "tpex_trust": 9206890161.0,
+   "tpex_trust": 10411808693.0,
    "twse_foreign": -164723785235.0,
    "twse_margin": -14532355000.0,
    "twse_trust": -14019815085.0,
    "tx_foreign_oi": 4753.0
   },
   "20": {
-   "tpex_foreign": 15193232941.0,
+   "tpex_foreign": 8958545645.0,
    "tpex_margin": -29313213000.0,
-   "tpex_trust": 26934043142.0,
+   "tpex_trust": 31248058839.0,
    "twse_foreign": -385911077818.0,
    "twse_margin": -88379323000.0,
    "twse_trust": 120176948992.0,
    "tx_foreign_oi": -2716.0
   },
   "3": {
-   "tpex_foreign": 12965896102.0,
+   "tpex_foreign": 3801941901.0,
    "tpex_margin": -3748126000.0,
-   "tpex_trust": -1213160110.0,
+   "tpex_trust": 1729522410.0,
    "twse_foreign": -18543266845.0,
    "twse_margin": -4176850000.0,
    "twse_trust": -1810060611.0,
    "tx_foreign_oi": -10003.0
   },
   "5": {
-   "tpex_foreign": 13712634509.0,
+   "tpex_foreign": 7670980354.0,
    "tpex_margin": -5657268000.0,
-   "tpex_trust": 1421401747.0,
+   "tpex_trust": 2645198959.0,
    "twse_foreign": -43823908086.0,
    "twse_margin": -9553060000.0,
    "twse_trust": -13609187414.0,

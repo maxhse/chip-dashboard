@@ -3,5 +3,11 @@
  "taifex_tx": {
   "net_oi_lots": -98603,
   "net_oi_value": -736879161000
+ },
+ "tpex_insti": {
+  "dealer": -1008227155,
+  "foreign": -4479632886,
+  "total": -6014812106,
+  "trust": -526952065
  }
 }
